@@ -1,0 +1,15 @@
+project_name: "Steam Game Review Recommendation Predictor"
+random_seed: 42
+
+data:
+  dataset_path: "data/steam_reviews.csv"
+  test_size: 0.2
+
+model:
+  max_features: 1000
+  ngram_range: [1, 2]
+  C: 1.0
+
+output:
+  metrics_path: "metrics.json"
+  model_path: "baseline_model.joblib"
